@@ -1,0 +1,6 @@
+@ToolHub.Api_HostAddress = http://localhost:5132
+
+GET {{ToolHub.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

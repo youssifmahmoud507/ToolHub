@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ToolHub.Api/ToolHub.Api.csproj" />
+  <Project Path="ToolHub.Application/ToolHub.Application.csproj" />
+  <Project Path="ToolHub.Domain/ToolHub.Domain.csproj" />
+  <Project Path="ToolHub.Infrastructure/ToolHub.Infrastructure.csproj" />
+  <Project Path="ToolHub.Tests/ToolHub.Tests.csproj" Id="12e6faa7-1a56-4db3-9433-d09d4a3d6bb0" />
+</Solution>
